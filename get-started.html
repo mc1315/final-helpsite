@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Web Design Final Project</title>
+
+        <!--bootstrap css-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+        
+        <!--favicon-->
+        <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    </head>
+
+    <body>
+        <header class="container pt-9 pb-4">
+            <h1>Web Design Final Project</h1>
+
+            <div id="quicklinks" class="d-flex align-items-start mb-7">
+                <h4>Quick Links:</h4>
+                <nav>
+                    <a href="index.html" class="m-3">Project Requirements</a>
+                    <a href="get-started.html">How to Get Started</a>
+                </nav>
+            </div>
+
+            <hr>
+        </header>
+        
+        <main class="container">
+            <section id="how-to" class="vh-100">
+                <h2>How to get started</h2>
+
+                <div id="howto-quicklinks" class="d-flex align-items-start mb-7">
+                    <h5>Quick Links: </h5>
+                    <nav>
+                        <a href="#html-help" class="m-3">HTML</a>
+                        <a href="#css-help">CSS</a>
+                        <a href="#tips-tricks-help" class="m-3">Tips & Tricks</a>
+                    </nav>
+                </div>
+
+                <div id="workflow">
+                    <h3>Recommended Workflow:</h3>
+                    <ul>
+                        <li>Download, unzip, rename start files</li>
+                        <li>Open in VS Code</li>
+                        <li>Add header and footer content <a href="#header-footer">Learn More →</a></li>
+                        <li>Add content from <b>page-content.txt</b> to your index page in proper HTML formatting <a href="#add-content">Learn More →</a></li>
+                        <li>Start CSS styling</li>
+                        <li>Start with big impact things first, like background-color and color properties, any styling applied to the body element, etc. then get more specific <a href="#css-help">Learn More →</a></li>
+                        <li>Review code</li>
+                        <li>Zip folder & upload to Canvas</li>
+                    </ul>
+                    <h4 class="mt-7">Or go through step-by-step, <a href="#html-help">Next →</a></h4>
+                </div>
+            </section>
+
+            <section id="html-help" class="pt-5">
+                <h3>HTML Help</h3>
+
+                <div id="header-footer" class="min-vh-100 py-9">
+                    <h4 class="mb-5">Add header and footer content</h4>
+                    <p>Use this image for reference</p>
+                    <img src="page-structure.png" alt="page structure example">
+                    <p>Add logos and links, think about how they will need to be styled</p>
+                    <a href="#add-content">Next →</a>
+                </div>
+
+                <div id="add-content" class="vh-100 py-9">
+                    <h4 class="mb-5">Add content from <b>page-content.txt</b> to your index page in proper HTML formatting</h4>
+                    <p>Add each piece of text as its own HTML element</p>
+                    <p>For example: The Orange Blossom Eatery → &lt;h1&gt;The Orange Blossom Eatery&lt;/h1&gt;</p>
+                    <p>You will need to use paragraph elements, heading elements (h1 - h6), lists, a elements, and image elements</p>
+                    <p>You can use &lt;b&gt; &lt;/b&gt; around any content to make it bold</p>
+                    <p>Wrap groups of content in separating elements like &lt;article&gt; &lt;section&gt; or &lt;div&gt;</p>
+                    <p>Using a class attribute on repeated elements (like the images on the home page) can help with styling</p>
+                    <a href="#content-structure">Next →</a>
+                </div>
+
+                <div id="content-structure" class="vh-100 py-9">
+                    <h4 class="mb-5">I would recommend adding content in the following order, each item category should have it's own separating elements like &lt;article&gt; &lt;section&gt; or &lt;div&gt;</h4>
+                    <ul>
+                        <li>header</li>
+                        <li>image</li>
+                        <li>introduction</li>
+                        <li>menu highlights</li>
+                        <li>address</li>
+                        <li>hours</li>
+                        <li>subscribe (already added)</li>
+                        <li>image</li>
+                        <li>footer</li>
+                    </ul>
+                    <a href="#css-help">Next →</a>
+                </div>
+            </section>
+
+
+            <section id="css-help" class="pt-5">
+                <h3>CSS Help</h3>
+
+                <div id="images" class="vh-100 py-9">
+                    <h4 class="mb-5">Images</h4>
+                    <p>Make sure the file path for your images includes the images folder name, like this:</p>
+                    <ul>
+                        <li>&lt;img src="images/ob-logo-main.png" alt="logo for the orange blossom eatery" width="500px"></li>
+                    </ul>
+                    <p>You can change the size of an individul image in HTML by adding the height or width attribute</p>
+                    <p>You can change the size of all images in CSS</p>
+                    <p>Consider adding class attributes to each image since there are multiple, using one for the full width image and a different one for the menu images would be helpful</p>
+                    <p>Height and Width values can use px, %, and vw</p>
+                    <p>In the example, I used these values:</p>
+                    <ul>
+                        <li>header logo: 300px width</li>
+                        <li>footer logo: 125px height</li>
+                    </ul>
+                    <a href="#sizing">Next →</a>
+                </div>
+
+                <div id="sizing" class="min-vh-100 py-9">
+                    <h4 class="mb-5">Sizing</h4>
+                    <p>Padding: between content and border</p>
+                    <p>Margin: outside the border (between box and surrounding boxes)</p>
+                    <div>
+                        <img src="padding-property.jpeg" alt="padding example" width="500px">
+                        <img src="margin-property.jpeg" alt="margin example" width="500px" class="ms-5">
+                    </div>
+                    <img src="css-values-explained.webp" alt="shorthand values example" width="500px" class="my-5"><br>
+                    <a href="#color">Next →</a>
+                </div>
+
+                <div id="color" class="vh-100 py-9">
+                    <h4 class="mb-5">Color</h4>
+                        <div class="fg-black p-3 mb-5" style="background-color: #fff7f0;">
+                            <p><b>#fff7f0</b></p>
+                            <p>Background Color</p>
+                        </div>
+                        <div class="fg-black p-3 mb-5" style="background-color: #ffefe2;">
+                            <p><b>#ffefe2</b></p>
+                            <p>Header Background Color</p>
+                        </div>
+                        <div class="p-3 mb-5" style="background-color: #ed8731;">
+                            <p><b>#ed8731</b></p>
+                            <p>Orange Color</p>
+                        </div>
+                        <div class="p-3 mb-5" style="background-color: #3f4a39;">
+                            <p><b>#3f4a39</b></p>
+                            <p>Green Color</p>
+                        </div>
+                    <a href="#centering">Next →</a>
+                </div>
+
+                <div id="centering" class="min-vh-100 py-9">
+                    <h4 class="mb-5">Centering</h4>
+                    <p><b>text-align: center;</b> will center text</p>
+                    <p>To center an entire element, try <b>margin: auto;</b></p>
+                    <p>If <b>margin: auto;</b> doesn't work, try try making sure the element is a block level element with <b>display: block;</b> and setting the width of the element with <b>width: __px;</b></p>
+                    <p>For further information: <a href="https://css-tricks.com/centering-css-complete-guide/" target="_blank">Guide to Centering in CSS</a></p>
+                    <img src="margin-auto.jpeg" alt="margin auto example" width="500px" class="mb-5"><br>
+                    <a href="#flexbox">Next →</a>
+                </div>
+
+                <div id="flexbox" class="min-vh-100 py-9">
+                    <h4 class="mb-5">Flexbox</h4>
+                    <p>Remember to set <b>display: flex;</b> on the containing element</p>
+                    <p>For further information: <a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/" target="_blank">Guide to Flexbox</a> (includes pictures and examples)</p>
+                    <img src="flex-example-1.jpeg" alt="flexbox example" width="500px" class="my-5">
+                    <img src="flexbox.png" alt="flexbox properties" width="500px" class="ms-5"><br>
+                    <a href="#selectors">Next →</a>
+                </div>
+
+                <div id="selectors" class="vh-100 py-9">
+                    <h4 class="mb-5">Selectors</h4>
+                    <p>CSS selectors can help narrow down where you are applying styles</p>
+                    <p>Class attributes in HTML can be repeated, helpful for styling repeated things</p>
+                    <ul>
+                        <li>&lt;p class="example"&gt; → .example</li>
+                    </ul>
+                    <p>ID attributes in HTML can only be used once, helpful for styling specific things</p>
+                    <ul>
+                        <li>&lt;p id="example"&gt; → #example</li>
+                    </ul>
+                    <a href="#tips-tricks-help">Next →</a>
+                </div>
+            </section>
+
+
+            <section id="tips-tricks-help" class="vh-100 py-9">
+                <h3>Tips & Tricks</h3>
+
+                <h4 class="my-7">HTML</h4>
+                <p>Wrap groups of content in separating elements like &lt;article&gt; &lt;section&gt; or &lt;div&gt;</p>
+                <p>Using a class attribute on repeated elements (like the images on the home page) can help with styling</p>
+                <p>Make sure the file path for your images includes the images folder name, like this:</p>
+                    <ul>
+                        <li>&lt;img src="images/ob-logo-main.png" alt="logo for the orange blossom eatery" width="500px"></li>
+                    </ul>
+                <hr>
+
+                <h4 class="my-7">Sizing</h4>
+                <p>Page Width: 1920px</p>
+                <p>Header Height: 220px (logo image width: 300px)</p>
+                <p>Footer Height: 170px (logo image height: 125px)</p>
+                <hr>
+                
+                <h4 class="my-7">Additional Resources</h4>
+                <p>Use start code and previous demo steps for reference</p>
+                <p>On Canvas, you can find further resources Modules → Course resources</p>
+                <a href="https://beacon.instructure.com/courses/4200/pages/mini-website-project?module_item_id=401752" target="_blank">Game Website Resource Page (Class 1)</a>
+                <a href="https://beacon.instructure.com/courses/4201/pages/mini-website-project?module_item_id=401672" target="_blank" class="ms-5">Game Website Resource Page (Class 2)</a>
+                <br>
+                <a href="https://quickref.me/html" target="_blank">HTML Cheatsheet</a>
+                <a href="https://quickref.me/css3" target="_blank" class="ms-5">CSS Cheatsheet</a>
+            </section>
+
+        </main>
+        
+        <footer class="container">
+            <a href="#quicklinks" class="position-fixed bottom-0 end-0 p-5">↑ Jump to Top</a>
+        </footer>
+
+        <!--bootstrap js link-->
+        <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    </body>
+</html>
